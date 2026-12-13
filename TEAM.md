@@ -1,36 +1,15 @@
-# Team
+# Thông tin người thực hiện — Lab Day 26
 
-## Thông tin nhóm
+## Hình thức
 
-- Tên nhóm:
-- Lớp / Level:
-- Repo nhóm: `K5-<Level>-DAY26-<TenNhom>-SequenceTrackingID`
+Bài được thực hiện cá nhân; không có nhóm hoặc thành viên đối chiếu. Do đó các bước ghép liên thành viên và kiểm chéo nhóm không áp dụng cho hồ sơ này.
 
-## Thành viên
+| STT | Họ tên | MSSV | Email | Phạm vi frame | Vai trò |
+|---:|---|---|---|---|---|
+| 1 | Nguyễn Trường Nam | 2A202604067 | Không cung cấp | 0–24 | Gán cuboid, tracking, cấp gid, tự kiểm và lập báo cáo |
 
-Số thứ tự (`STT`) trong bảng này phải khớp với tên tệp cá nhân `1.json`, `2.json`... và khúc frame theo [PHOI_HOP.md](PHOI_HOP.md).
+## Hiện vật cá nhân
 
-| STT | Họ tên | MSSV | Email | Khúc (frame) | Vai trò |
-| --: | ------ | ---- | ----- | ------------ | ------- |
-|   1 | ...    | ...  | ...   | 0–4          | Trưởng nhóm |
-|   2 | ...    | ...  | ...   | 4–9          | Giữ guideline |
-|   3 | ...    | ...  | ...   | 9–15         | Giữ sổ ID |
-|   4 | ...    | ...  | ...   | 15–24        | QC (kiêm viết báo cáo & kiểm hướng/kích thước nếu nhóm 4) |
-
-*(Nếu nhóm 5 hoặc 6 người, thêm dòng 5, 6 và cập nhật cột `Khúc (frame)` đúng theo bảng chia khúc trong `PHOI_HOP.md`.)*
-
-## Cá nhân
-
-Mỗi thành viên đồng thời tạo một báo cáo riêng trong `report/team/` theo dạng:
-
-```text
-report/team/<MSSV>_<HoTen>.md
-```
-
-Ví dụ: `report/team/20241234_NguyenVanAn.md`.
-
-### <HoVaTen>-<MSSV>
-
-- **STT & khúc phụ trách:** ...
-- **Vai trò & phần việc cụ thể:** ...
-- **Bằng chứng:** `nop_bai/p1/goc/<số>.json`, `nop_bai/p2/goc/<số>.json`, các dòng đã ghi trong `QUYET_DINH.md` / `KIEM_CHEO.md` / `SO_ID.csv`.
+- Phase 1: `nop_bai/p1/1.json` và bản gốc `nop_bai/p1/goc/1.json`.
+- Phase 2: `nop_bai/p2/1.json` và bản gốc `nop_bai/p2/goc/1.json`.
+- Báo cáo: `report/team/2A202604067_NguyenTruongNam.md`.

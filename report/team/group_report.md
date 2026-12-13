@@ -1,40 +1,27 @@
-# Báo cáo nhóm — Day 26
+# Báo cáo tổng kết — bài làm cá nhân Day 26
 
-## 1. Thông tin nhóm
+## Hình thức thực hiện
 
-- Tên nhóm: ...
-- Số thành viên: ...
-- Thành viên, MSSV, khúc frame và vai trò: xem [TEAM.md](../../TEAM.md)
+Bài được Nguyễn Trường Nam (2A202604067) thực hiện một mình trên task CVAT 42, job 46. Không có thành viên nhóm, buổi đồng thuận hoặc người kiểm chéo độc lập. Vì vậy các chỉ số bất đồng giữa thành viên và đóng góp nhóm không phát sinh, không thể thống kê.
 
-## 2. Quy trình phối hợp và hiệu chỉnh
+## Kết quả annotation
 
-Tóm tắt kết quả buổi hiệu chỉnh frame 0 và frame 12 (số điểm bất đồng ban đầu, các quy ước nhóm đã chốt trong `QUYET_DINH.md`).
+- Chuỗi dữ liệu gồm 25 frame, từ frame 0 đến frame 24.
+- Phase 1: 191 cuboid trong annotation xuất từ CVAT.
+- Phase 2: 61 Track, gồm 31 Car, 18 Cyclist, 6 Truck, 4 Van và 2 Pedestrian.
+- Kiểm tra cấu trúc file `d26_final`: đủ 61 `gid`, các giá trị là số nguyên dương duy nhất từ 1 đến 61.
+- Sổ ID nằm tại `SO_ID.csv`.
 
-...
+## Các file tổng hợp
 
-## 3. Số liệu bất đồng trước và sau xử lý
+Vì chỉ có một người gán toàn bộ chuỗi, `nop_bai/p1/nhom.json` và `nop_bai/p2/nhom.json` lần lượt là bản sao annotation cá nhân toàn chuỗi, không phải kết quả ghép nhiều thành viên.
 
-Ghi số dòng trong `khac_biet_p1.csv` và `khac_biet_p2.csv` ở lần ghép đầu tiên và sau khi cả nhóm sửa xong:
+## Tự đánh giá và giới hạn
 
-| Phase | Số dòng bất đồng ban đầu | Số dòng sau khi xử lý | Loại lỗi gặp nhiều nhất |
-|---|---:|---:|---|
-| Phase 1 (`khac_biet_p1.csv`) | ... | ... | ... |
-| Phase 2 (`khac_biet_p2.csv`) | ... | ... | ... |
+Tôi đã tạo cuboid, nối Track và điền `gid`. Tôi chưa có người thứ hai kiểm tra độc lập độ chính xác hình học, các mối nối Track hoặc tính đúng của từng ID khi vật bị che/khuất rồi xuất hiện lại. Số liệu kiểm tra cấu trúc xác nhận file có đủ Track và ID, không thay thế được đánh giá chất lượng nhãn bằng quan sát point cloud và ảnh.
 
-## 4. Ba ca khó nhất
+## Hiện vật
 
-Nêu 3 trường hợp khó nhất nhóm gặp phải (ghi rõ frame, vật / `gid`, các ý kiến khác nhau, cách nhóm chốt và lý do):
-
-1. ...
-2. ...
-3. ...
-
-## 5. Tổng hợp đóng góp
-
-Chi tiết đóng góp của từng thành viên nằm trong [TEAM.md](../../TEAM.md) và các tệp `report/team/<MSSV>_<HoTen>.md`.
-
-## 6. Nếu làm lại (đề xuất bổ sung guideline)
-
-Những quy ước nào nhóm thấy nên bổ sung vào `GUIDELINE.md` hoặc quy trình kiểm chéo để giảm sai lệch giữa các thành viên:
-
-...
+- Phase 1: `nop_bai/p1/1.json`, `nop_bai/p1/goc/1.json`, `nop_bai/p1/nhom.json`.
+- Phase 2: `nop_bai/p2/1.json`, `nop_bai/p2/goc/1.json`, `nop_bai/p2/nhom.json`.
+- Hồ sơ cá nhân: `report/team/2A202604067_NguyenTruongNam.md`.
